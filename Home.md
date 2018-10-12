@@ -8,6 +8,6 @@ Feature brainstorm:
 
 Architecture Overview:
 * NodeJS Backend
- * Serialize
+    * Serialize
 * VueJS Client Side
- * Vuetify
+    * Vuetify
