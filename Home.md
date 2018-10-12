@@ -8,7 +8,7 @@ Feature brainstorm:
 
 Architecture Overview:
 * NodeJS Backend
-    * Serialize
+    * Sequelize
 * VueJS Client Side
     * Vuetify
 * Electron?
