@@ -11,3 +11,4 @@ Architecture Overview:
     * Serialize
 * VueJS Client Side
     * Vuetify
+* Electron?
