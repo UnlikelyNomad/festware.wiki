@@ -5,3 +5,9 @@ Feature brainstorm:
 * Plane database
 * Manifesting
 * Group Manifesting
+
+Architecture Overview:
+* NodeJS Backend
+** Serialize
+* VueJS Client Side
+** Vuetify
